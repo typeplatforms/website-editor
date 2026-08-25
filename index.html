@@ -1,17 +1,9 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>WebForge — Website Editor</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="app">
-<header><div class="brand"><span class="logo">W</span><div><b>WebForge</b><small>Website Editor</small></div></div><div class="actions"><button id="previewBtn">Preview</button><button id="saveBtn">Save Project</button><button class="primary" id="exportBtn">Export Website</button><label class="import">Import Website<input id="importInput" type="file" accept=".zip,.html,.htm"></label></div></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WebForge — Visual Website Editor</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="app">
+<header><div class="brand"><div class="logo">W</div><div><strong>WebForge</strong><small>Visual Website Editor</small></div></div><div class="top-actions"><button id="undoBtn" title="Undo">↶</button><button id="redoBtn" title="Redo">↷</button><button id="desktopBtn">Desktop</button><button id="mobileBtn">Mobile</button><button id="previewBtn">Preview</button><button id="saveBtn">Save</button><button id="projectBtn">Project</button><label class="import-btn">Import <input id="importInput" type="file" accept=".zip,.html,.htm,.json"></label><button class="primary" id="exportBtn">Export ZIP</button></div></header>
 <div class="workspace">
-<aside class="sidebar left"><h3>Elements</h3><div class="elements"><button data-add="text">T <span>Text</span></button><button data-add="heading">H <span>Heading</span></button><button data-add="button">▣ <span>Button</span></button><button data-add="image">▧ <span>Image</span></button><button data-add="section">▤ <span>Section</span></button><button data-add="divider">― <span>Divider</span></button></div><h3>Pages</h3><div id="pages"></div><button class="add-page" id="addPage">+ Add page</button></aside>
-<main><div class="canvas-wrap"><div class="canvas" id="canvas"></div></div></main>
-<aside class="sidebar right"><h3>Properties</h3><div id="properties"><p class="muted">Select an element to edit it.</p></div></aside>
-</div></div>
-<div class="toast" id="toast"></div>
-<script src="app.js"></script>
-</body></html>
+<aside class="panel left"><div class="panel-title">Elements</div><div class="element-grid"><button data-add="heading"><i>H</i>Heading</button><button data-add="text"><i>T</i>Text</button><button data-add="button"><i>▣</i>Button</button><button data-add="image"><i>▧</i>Image</button><button data-add="section"><i>▤</i>Section</button><button data-add="card"><i>□</i>Card</button><button data-add="spacer"><i>↕</i>Spacer</button><button data-add="divider"><i>―</i>Divider</button></div><div class="panel-title pages-title">Pages</div><div id="pages"></div><button class="add-page" id="addPage">＋ New page</button><div class="hint">Tip: drag elements on the canvas to reorder them.</div></aside>
+<main class="stage"><div class="stagebar"><span id="pageTitle">Home</span><span class="status" id="status">Saved locally</span></div><div class="canvas-wrap"><div class="canvas" id="canvas"></div></div></main>
+<aside class="panel right"><div class="panel-title">Design</div><div id="properties"><p class="muted">Select an element to edit its content and design.</p></div></aside>
+</div></div><div class="toast" id="toast"></div><script src="app.js"></script></body></html>
