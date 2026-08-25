@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>WebForge — Website Editor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div class="brand"><span class="logo">W</span><div><b>WebForge</b><small>Website Editor</small></div></div><div class="actions"><button id="previewBtn">Preview</button><button id="saveBtn">Save Project</button><button class="primary" id="exportBtn">Export Website</button><label class="import">Import Website<input id="importInput" type="file" accept=".zip,.html,.htm"></label></div></header>
+<div class="workspace">
+<aside class="sidebar left"><h3>Elements</h3><div class="elements"><button data-add="text">T <span>Text</span></button><button data-add="heading">H <span>Heading</span></button><button data-add="button">▣ <span>Button</span></button><button data-add="image">▧ <span>Image</span></button><button data-add="section">▤ <span>Section</span></button><button data-add="divider">― <span>Divider</span></button></div><h3>Pages</h3><div id="pages"></div><button class="add-page" id="addPage">+ Add page</button></aside>
+<main><div class="canvas-wrap"><div class="canvas" id="canvas"></div></div></main>
+<aside class="sidebar right"><h3>Properties</h3><div id="properties"><p class="muted">Select an element to edit it.</p></div></aside>
+</div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
